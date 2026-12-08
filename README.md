@@ -31,23 +31,6 @@
                 </p>
             </td>
         </tr>
-        <tr>
-            <td width="300">
-                <img src="./img/IconoPuntoMartinez.png" width="100%" alt="Soluciones Web" />
-            </td>
-            <td>
-                <h3>Punto Martínez (Soluciones web - Freelance)</h3>
-                <p>Plataforma de servicios web para PYMES. Ofrezco creación de sitios competitivos con gestión integral de dominios y hosting, facilitando la digitalización de pequeños negocios.</p>
-                <p>
-                    <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white" />
-                    <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-                    <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-                </p>
-                <p>
-                    <a href="https://www.puntomartinez.es" target="_blank" rel="noopener noreferrer">Visitar Sitio Web</a>
-                </p>
-            </td>
-        </tr>
     </table>
     <br>
     <img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=900&size=30&duration=3000&pause=1000&color=9C9C9C&center=true&vCenter=true&width=750&lines=STACK+TECNOL%C3%93GICO;HERRAMIENTAS" alt="Typing SVG" />
